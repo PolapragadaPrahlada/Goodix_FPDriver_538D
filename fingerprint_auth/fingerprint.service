@@ -1,0 +1,13 @@
+[Unit]
+Description=Fingerprint Authentication Service
+After=network.target
+
+[Service]
+Type=simple
+User=prahlada
+ExecStart=/home/prahlada/LinuxAuth/fingerprint_auth/venv/bin/python /home/prahlada/LinuxAuth/fingerprint_auth/daemon.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
